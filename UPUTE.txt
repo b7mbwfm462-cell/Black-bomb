@@ -1,0 +1,23 @@
+BLACK HOLE ODYSSEY V4
+
+NOVO
+- pseudo-3D dubina, perspektiva i parallax svemir
+- šest različitih pozadina/zona koje se izmjenjuju po levelima
+- energija i zaštitni power-upovi i na boss levelima
+- dodatni život kao rijedak power-up
+- 3 života
+- combo sustav do x9
+- tri vrste neprijatelja: scout, zigzag i tank
+- dvije vrste prepreka
+- tri različita boss obrasca pucanja
+- eksplozije, screen shake i jači vizualni efekti
+- kontrole ostaju podignute iznad Safari trake
+
+AŽURIRANJE
+1. Raspakiraj ZIP.
+2. U isti GitHub repository uploadaj sve datoteke.
+3. Commit changes.
+4. Pričekaj GitHub Pages deployment.
+5. Potpuno zatvori igru i Safari.
+6. Ponovno otvori link i osvježi.
+7. Ako se zadrži stara verzija, obriši ikonu s početnog zaslona i ponovno je dodaj.
